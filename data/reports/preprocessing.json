@@ -3,6 +3,6 @@
   "step_hours": 24,
   "valid_rows": 594643,
   "invalid_rows": 0,
-  "output": "E:\\financial-fraud-streaming\\data\\processed\\banksim_clean.csv",
-  "invalid_output": "E:\\financial-fraud-streaming\\data\\reports\\invalid_rows.csv"
+  "output": "/opt/airflow/project/data/processed/banksim_clean.csv",
+  "invalid_output": "/opt/airflow/project/data/reports/invalid_rows.csv"
 }

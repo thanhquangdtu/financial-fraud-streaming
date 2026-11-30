@@ -12,7 +12,7 @@
   "train": {
     "rows": 392733,
     "fraud": 5000,
-    "seconds": 121.4
+    "seconds": 133.0
   },
   "threshold_chosen_on": "validation (max F1)",
   "validation": {
@@ -22,7 +22,7 @@
     "f1": 0.8246,
     "flagged": 1104,
     "actual_fraud": 1120,
-    "pr_auc": 0.8917,
+    "pr_auc": 0.8918,
     "roc_auc": 0.9976,
     "rows": 101793
   },
@@ -62,5 +62,5 @@
     },
     "rule": "flag amount >= 205.19 (top 1.27% of train amounts)"
   },
-  "export_max_abs_diff_vs_sklearn": 1.1102230246251565e-15
+  "export_max_abs_diff_vs_sklearn": 1.3322676295501878e-15
 }

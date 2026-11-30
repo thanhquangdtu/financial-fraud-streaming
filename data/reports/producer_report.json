@@ -1,13 +1,13 @@
 {
-  "input": "E:\\financial-fraud-streaming\\data\\processed\\validation.csv",
+  "input": "/opt/airflow/project/data/processed/test.csv",
   "topic": "transactions.raw",
-  "target_rate_eps": 40.0,
-  "start_index": 6573,
-  "sent": 200,
+  "target_rate_eps": 100.0,
+  "start_index": 0,
+  "sent": 300,
   "skipped": 0,
   "completed": false,
   "paused_seconds": 0.0,
-  "elapsed_seconds": 4.985,
-  "effective_rate_eps": 40.12,
-  "next_index": 6773
+  "elapsed_seconds": 3.0243,
+  "effective_rate_eps": 99.2,
+  "next_index": 300
 }
